@@ -3,7 +3,9 @@ from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, filters, ContextTypes, CallbackQueryHandler
 from deep_translator import GoogleTranslator
 
+#this is the Token_id, you get from bot father from telegram
 TOKEN_ID = os.environ('TOKEN_ID')
+
 user_language = {}
 DEFAULT_LANGUAGE = "English"
 SUPPORTED_LANGUAGE = {
@@ -106,3 +108,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
